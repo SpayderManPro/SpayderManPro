@@ -1,116 +1,111 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:8B0000,100\:FF2525&height=220&section=header&text=SPAYDER%20MAN%20PRO&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=DEVELOPER%20%7C%20CYBERSECURITY%20%7C%20TECHNOLOGY&descAlignY=60&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080808,50:8B0000,100\:FF2525\&height=220\&section=header\&text=SPAYDER%20MAN%20PRO\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=DEVELOPER%20%7C%20CYBERSECURITY%20%7C%20TECHNOLOGY\&descAlignY=60\&descSize=15\&animation=fadeIn)" width="100%" />
+![SPAYDER MAN PRO](https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:750000,100:ff2020&height=220&section=header&text=SPAYDER%20MAN%20PRO&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20CYBERSECURITY%20%7C%20TECHNOLOGY&descAlignY=60&descSize=15)
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=FF3333&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub;Developer+%7C+Security+Enthusiast;Building+Ideas+Into+Reality;Code.+Create.+Explore](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=19\&pause=1000\&color=FF3333\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub;Developer+%7C+Security+Enthusiast;Building+Ideas+Into+Reality;Code.+Create.+Explore)." />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=FF3333&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+GITHUB;SPAYDER+MAN+PRO;DEVELOPER+%7C+SECURITY+ENTHUSIAST;BUILDING+THE+FUTURE" />
+</p>
 
-\<br/>
-
-
-\
-
-
-\</div>
+<p align="center">
+  <a href="https://github.com/SpayderManPro"><img src="https://img.shields.io/badge/GITHUB-SPAYDERMANPRO-black?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://syx4.ir"><img src="https://img.shields.io/badge/WEBSITE-SYX4.IR-9b0000?style=for-the-badge&logo=googlechrome"></a>
+  <a href="https://t.me/ddosxa"><img src="https://img.shields.io/badge/TELEGRAM-DDOSXA-229ED9?style=for-the-badge&logo=telegram"></a>
+</p>
 
 ---
 
-## 🕷️ WHO IS SPAYDER MAN PRO?
+# 🕷️ ABOUT ME
 
 ```text
-Name       : Spayder Man Pro
-Role       : Developer & Cybersecurity Enthusiast
-Focus      : Programming | Web Development | Security
-Website    : https://syx4.ir
-Telegram   : @ddosxa
-Mindset    : Learn • Build • Improve
+╔══════════════════════════════════════╗
+║          SPAYDER MAN PRO             ║
+╠══════════════════════════════════════╣
+║  Role     : Developer                ║
+║  Interest : Cybersecurity            ║
+║  Focus    : Web & Programming        ║
+║  Website  : Syx4.ir                  ║
+║  Telegram : @ddosxa                  ║
+║  Motto    : Learn. Build. Evolve.    ║
+╚══════════════════════════════════════╝
 ```
 
-I'm passionate about technology, programming, web development and cybersecurity.
+I'm a technology enthusiast interested in programming, web development, cybersecurity and creating useful digital projects.
 
-I enjoy exploring new technologies, building creative projects and learning how systems work.
+I enjoy learning new technologies, experimenting with code and turning creative ideas into real projects.
 
-> "The best way to predict the future is to build it."
-
----
-
-## ⚡ TECH STACK & SKILLS
-
-\<div align="center">
-
-### 💻 Programming
-
-\<img src="[https://skillicons.dev/icons?i=python,html,css,js,cpp,cs](https://skillicons.dev/icons?i=python,html,css,js,cpp,cs)" />
-
-### 🛡️ Cybersecurity & Tools
-
-\<img src="[https://skillicons.dev/icons?i=kali,linux,windows,git,github,vscode](https://skillicons.dev/icons?i=kali,linux,windows,git,github,vscode)" />
-
-### 🌐 Web Development
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js,php,bootstrap](https://skillicons.dev/icons?i=html,css,js,php,bootstrap)" />
-
-\</div>
+> 🕷️ "Think different. Code smarter. Build stronger."
 
 ---
 
-## 🔥 FEATURED PROJECTS
+# ⚡ TECH STACK
 
-\<div align="center">
+### 💻 PROGRAMMING
 
-\<a href="[https://github.com/SpayderManPro](https://github.com/SpayderManPro)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SpayderManPro&repo=SPAYDER-SUITE&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF3333](https://github-readme-stats.vercel.app/api/pin/?username=SpayderManPro\&repo=SPAYDER-SUITE\&theme=dark\&hide_border=true\&bg_color=0D1117\&title_color=FF3333)" /> \</a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
 
-\</div>
+### 🛡️ SECURITY & SYSTEMS
 
-More projects coming soon...
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+
+### 🌐 DEVELOPMENT
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Web Security](https://img.shields.io/badge/Web_Security-8B0000?style=for-the-badge&logo=owasp&logoColor=white)
 
 ---
 
-## 📊 GITHUB STATISTICS
+# 🔥 GITHUB STATISTICS
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SpayderManPro&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SpayderManPro&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=SpayderManPro\&show_icons=true\&theme=dark\&hide_border=true\&bg_color=0D1117\&title_color=FF3333\&icon_color=FF3333\&text_color=FFFFFF)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SpayderManPro&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF3333&text_color=FFFFFF)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SpayderManPro&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF3333&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=SpayderManPro\&layout=compact\&theme=dark\&hide_border=true\&bg_color=0D1117\&title_color=FF3333\&text_color=FFFFFF)" />
-
-\<br/>
-
-\<img width="90%" src="[https://streak-stats.demolab.com?user=SpayderManPro&theme=dark&hide_border=true&background=0D1117&ring=FF3333&fire=FF3333&currStreakLabel=FF3333](https://streak-stats.demolab.com?user=SpayderManPro\&theme=dark\&hide_border=true\&background=0D1117\&ring=FF3333\&fire=FF3333\&currStreakLabel=FF3333)" />
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=SpayderManPro&theme=dark&hide_border=true&background=0D1117&ring=FF3333&fire=FF3333&currStreakLabel=FF3333)
 
 ---
 
-## 🧠 CURRENT FOCUS
+# 🎯 CURRENT FOCUS
 
-- 🚀 Improving programming skills
+- 🚀 Developing creative software projects
+- 🐍 Improving Python programming
 - 🌐 Building modern websites
 - 🛡️ Learning ethical cybersecurity
-- 🐍 Developing Python projects
-- 💡 Exploring new technologies
+- ⚡ Exploring new technologies
+- 💻 Building useful tools
 
 ---
 
-## 🤝 CONNECT WITH ME
+# 🤝 CONNECT WITH ME
 
-\<div align="center">
-
-\<a href="[https://github.com/SpayderManPro](https://github.com/SpayderManPro)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" /> \</a>
-
-\<a href="[https://t.me/ddosxa](https://t.me/ddosxa)"> \<img src="[https://img.shields.io/badge/Telegram-Contact-229ED9?style=for-the-badge&logo=telegram](https://img.shields.io/badge/Telegram-Contact-229ED9?style=for-the-badge\&logo=telegram)" /> \</a>
-
-\<a href="[https://syx4.ir](https://syx4.ir)"> \<img src="[https://img.shields.io/badge/Website-Visit-8B0000?style=for-the-badge&logo=googlechrome](https://img.shields.io/badge/Website-Visit-8B0000?style=for-the-badge\&logo=googlechrome)" /> \</a>
-
-\</div>
+<p align="center">
+  <a href="https://github.com/SpayderManPro">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github">
+  </a>
+  <a href="https://t.me/ddosxa">
+    <img src="https://img.shields.io/badge/Telegram-Contact-229ED9?style=for-the-badge&logo=telegram">
+  </a>
+  <a href="https://syx4.ir">
+    <img src="https://img.shields.io/badge/Website-Visit-8B0000?style=for-the-badge&logo=googlechrome">
+  </a>
+</p>
 
 ---
 
-\<div align="center">
+<p align="center">
 
 ### 🕷️ SPAYDER MAN PRO
 
-**BUILDING THE FUTURE, ONE LINE AT A TIME.**
+**CODE • CREATE • INNOVATE**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FF2525,50:8B0000,100:080808&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:FF2525,50:8B0000,100:080808\&height=120\&section=footer)" width="100%" />
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:ff2020,50:750000,100:080808&height=120&section=footer)
 
-\</div>
+</p>
